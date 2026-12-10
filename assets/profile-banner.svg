@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080C16"/><stop offset=".55" stop-color="#111B30"/><stop offset="1" stop-color="#090E19"/></linearGradient>
+    <radialGradient id="blue"><stop stop-color="#2469C9" stop-opacity=".28"/><stop offset="1" stop-color="#2469C9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orange"><stop stop-color="#F15A22" stop-opacity=".22"/><stop offset="1" stop-color="#F15A22" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent"><stop stop-color="#4C94FF"/><stop offset=".55" stop-color="#9AB7EA"/><stop offset="1" stop-color="#F77A45"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFDEFA"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A8C1F0" stroke-opacity=".055"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="258" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <ellipse cx="180" cy="40" rx="430" ry="245" fill="url(#blue)"/>
+    <ellipse cx="920" cy="245" rx="370" ry="230" fill="url(#orange)"/>
+    <rect width="1000" height="260" fill="url(#grid)"/>
+    <g fill="none" stroke="#699BEA" stroke-opacity=".20"><path d="M0 54H82L125 97H178M0 73H63L106 116H145M1000 204H918L875 161H822M1000 185H937L894 142H855"/></g>
+    <g fill="#82ACF2" fill-opacity=".5"><circle cx="178" cy="97" r="2.5"/><circle cx="145" cy="116" r="2.5"/><circle cx="822" cy="161" r="2.5"/><circle cx="855" cy="142" r="2.5"/></g>
+    <rect x="460" y="64" width="80" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="500" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="700" letter-spacing="1.2" fill="url(#name)">Joseph Hanna</text>
+    <text x="500" y="172" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="1.8" fill="#B9C7DF">Computer Engineering <tspan fill="#FB864F">@ UTSA</tspan></text>
+    <path d="M0 258H1000" stroke="url(#accent)" stroke-width="3"/>
+  </g>
+  <rect x="1" y="1" width="998" height="258" rx="18" fill="none" stroke="#859AC4" stroke-opacity=".28"/>
+</svg>
