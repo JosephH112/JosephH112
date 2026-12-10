@@ -1,9 +1,3 @@
-<br>
-
-<h1 align="center">Joseph Hanna</h1>
-
 <p align="center">
-  <code>Computer Engineering @ UTSA</code>
+  <img src="./assets/profile-banner.svg" width="100%" alt="Joseph Hanna | Computer Engineering @ UTSA">
 </p>
-
-<br>
